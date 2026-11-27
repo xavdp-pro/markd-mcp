@@ -89,3 +89,10 @@ markd_parent: folder-uuid-456
 
 Voir `/apps/markd-v2/app/markd-package/docs/architecture/mcp-sync-local.md` pour plus de détails.
 
+---
+
+## Support
+
+If you find this project useful and would like to support its development, you can buy me a coffee:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/xavdp)
